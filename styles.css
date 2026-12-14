@@ -374,3 +374,4 @@ h2,h3,p{overflow-wrap:break-word}
 .console-form input::placeholder{color:#4f7a62}
 @keyframes consoleIn{from{opacity:0;transform:translate(-50%,16px)}}
 @media(max-width:700px){.sys-console{bottom:12px;font-size:12px}}
+.hero-tail{color:#b3c8cc;font-weight:700;font-size:.5em;letter-spacing:-.05em}

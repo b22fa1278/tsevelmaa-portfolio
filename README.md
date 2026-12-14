@@ -20,7 +20,7 @@ SWE334 Интернэт програмчлал · Бие даалт 2 · Хув�
 | --- | --- |
 | Нэр, чиглэл, нэг өгүүлбэр | Нүүр хэсэг (`#top`) |
 | Миний тухай, ур чадвар | `#about`, `#skills` |
-| 3+ бүтээл: зураг, тайлбар, холбоос | `#projects`: StudyMate (сайт + GitHub), Coffee Journey (сайт + GitHub), Shop.mn, RentalSystem, CourseFlow (3D демо) |
+| 3+ бүтээл: зураг, тайлбар, холбоос | `#projects`: StudyMate (сайт + GitHub), Shop.mn, RentalSystem, CourseFlow (3D демо) |
 | Холбоо барих | `#contact`: и-мэйл, GitHub |
 | Responsive, байршуулалт | 1000px, 700px, 400px-ийн media query; утсан дээр порталууд 2×2. Vercel дээр байршсан |
 
@@ -62,6 +62,6 @@ npm test        # API тест
 ## Эх сурвалж
 
 - Фонт: [DM Mono](https://fonts.google.com/specimen/DM+Mono), [Manrope](https://fonts.google.com/specimen/Manrope) — Google Fonts (SIL Open Font License)
-- `assets/` доторх зургууд нь миний өөрийн StudyMate болон Coffee Journey төслийн дэлгэцийн зураг
+- `assets/` доторх зураг нь миний өөрийн StudyMate төслийн дэлгэцийн зураг
 - Дүрс тэмдэг: Unicode тэмдэгт (◇ ▤ ⌘ ✦ ✳)
 - Хөгжүүлэлтэд AI хэрэгсэл (ChatGPT, Claude) ашигласан
