@@ -40,12 +40,12 @@
           <p class="hero-salute">Сайн уу, би</p>
           <h1>Цэвэлмаа<span class="hero-period">.</span></h1>
           <div class="role-line"><span class="role-indicator">SYS</span><p>Мэдээллийн системийн <strong>менежментийн оюутан</strong></p></div>
-          <p class="hero-description">Системийг зөвхөн гаднаас нь харах биш, дотор нь ямар логик ажиллаж байгааг судлах дуртай. Миний хийсэн гурван төслийг энэ удаа <em>3D ертөнцөөр аялж</em> танилцаарай.</p>
+          <p class="hero-description">Системийг зөвхөн гаднаас нь харах биш, дотор нь ямар логик ажиллаж байгааг судлах дуртай. Миний хийсэн дөрвөн системийг энэ удаа <em>3D ертөнцөөр аялж</em> танилцаарай.</p>
           <div class="hero-actions">
             <button class="button button-primary" type="button" data-enter-world><span class="btn-orbit" aria-hidden="true">◇</span> 3D ертөнцөд орох</button>
             <a class="button button-ghost" href="#projects">Төслүүдтэй танилцах</a>
           </div>
-          <div class="hero-bottom"><span>03 <small>СИСТЕМ</small></span><i></i><span>04 <small>ҮЕ ШАТ</small></span><i></i><span>∞ <small>СУДЛАХ ЗАМ</small></span></div>
+          <div class="hero-bottom"><span>04 <small>СИСТЕМ</small></span><i></i><span>04 <small>ҮЕ ШАТ</small></span><i></i><span>∞ <small>СУДЛАХ ЗАМ</small></span></div>
         </div>
         <button class="hero-world-preview" type="button" data-enter-world aria-label="3D System Explorer орчныг нээх">
           <span class="preview-corner corner-tl" aria-hidden="true"></span><span class="preview-corner corner-br" aria-hidden="true"></span>
@@ -55,10 +55,11 @@
             <span class="preview-core"><b>Ц</b><small>EXPLORE</small></span>
             <span class="preview-project mini-shop"><i>◇</i><span>SHOP.MN<small>ECOMMERCE</small></span></span>
             <span class="preview-project mini-rental"><i>▤</i><span>RENTALSYSTEM<small>MANAGEMENT</small></span></span>
+            <span class="preview-project mini-study"><i>✦</i><span>STUDYMATE<small>NEXT.JS · SUPABASE</small></span></span>
             <span class="preview-project mini-course"><i>⌘</i><span>COURSEFLOW<small>UML / DESIGN</small></span></span>
             <span class="preview-floor"></span>
           </span>
-          <span class="preview-footer"><span><i class="preview-light"></i> 3 ПОРТАЛ ИДЭВХТЭЙ</span><strong>ДОТОГШ АЯЛАХ</strong></span>
+          <span class="preview-footer"><span><i class="preview-light"></i> 4 ПОРТАЛ ИДЭВХТЭЙ</span><strong>ДОТОГШ АЯЛАХ</strong></span>
         </button>
       </div>
       <p class="hero-scroll"><span></span> ДООШ ҮРГЭЛЖЛҮҮЛЭХ</p>
@@ -81,6 +82,23 @@
     <section class="section-shell projects-section" id="projects">
       <div class="section-mark"><span>/ МИНИЙ ТӨСЛҮҮД</span><span>02 — CHOOSE A PORTAL</span></div>
       <div class="section-heading"><div><p class="section-kicker">SELECT YOUR DESTINATION</p><h2>Аль системд<br><em>аялах вэ?</em></h2></div><p>Портал бүр өөр асуудал, өөр логиктой. Нэгийг сонгоод 3D орчинд INPUT, LOGIC, DATA, OUTPUT гэсэн дөрвөн зангилаагаар нь аялж болно.</p></div>
+      <article class="project-feature" aria-labelledby="studyTitle">
+        <div class="feature-shot">
+          <img src="assets/studymate-calendar.png" alt="StudyMate-ийн 7 хоногийн хуанли: хичээл, ажлын өнгөт картууд" width="1200" height="760" loading="lazy">
+          <span class="feature-badge">LIVE · 04 / FULL-STACK</span>
+        </div>
+        <div class="feature-body">
+          <span class="project-number">04 / FULL-STACK · ХИЧЭЭЛИЙН ТӨСӨЛ</span>
+          <h3 id="studyTitle">StudyMate</h3>
+          <p>Оюутны хичээлийн хуваарь, хийх ажил, тэмдэглэл, давтлагын картыг нэг дор төлөвлөдөг вэб апп. Нэвтрэлт, мөр бүрийн хамгаалалт (RLS), бүлгийн хамтын ажил, QPay төлбөр, Leitner аргаар давтуулдаг карттай.</p>
+          <div class="tag-row"><span>Next.js 14</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>Tailwind</span></div>
+          <div class="link-row">
+            <a class="button button-primary" href="https://study-mate-ismd.vercel.app" target="_blank" rel="noopener noreferrer">Сайт үзэх ↗</a>
+            <a class="button button-ghost" href="https://github.com/b22fa1278/StudyMate" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <button type="button" class="button button-ghost" data-enter-project="study">3D-д орох ✦</button>
+          </div>
+        </div>
+      </article>
       <div class="project-grid">
         <article class="project-card shop-card">
           <div class="project-art" aria-hidden="true"><span class="art-grid"></span><span class="project-sigil">◇</span><span class="art-orbit"></span><span class="art-code">CART · CHECKOUT · ORDER</span></div>
@@ -95,6 +113,19 @@
           <div class="project-card-body"><span class="project-number">03 / SYSTEM DESIGN</span><h3>CourseFlow</h3><p>Хичээл сонгох үйл явцыг оролтоос баталгаажуулалт хүртэл загварчлан, UML-ын логик дарааллыг үзүүлнэ.</p><div class="tag-row"><span>UML</span><span>System analysis</span></div><button type="button" class="project-enter" data-enter-project="course">CourseFlow-ийн дотор орох <span class="portal-icon">⌘</span></button></div>
         </article>
       </div>
+      <article class="project-extra" aria-labelledby="coffeeTitle">
+        <img src="assets/coffee-journey.png" alt="«Миний аялал + Кофе хандив» сайтын нүүр: кофены аяга ба хичээлийн шатуудын картууд" width="1280" height="800" loading="lazy">
+        <div>
+          <span class="project-number">05 / СЕМИНАР · HTML, CSS, JS</span>
+          <h3 id="coffeeTitle">Миний аялал + Кофе хандив</h3>
+          <p>Интернэт програмчлалын 14 шатнаас хамгийн их зүйл өгсөн 6-г нь картаар өгүүлдэг, кофе хандивын самбартай нэг хуудас. Дэмжигчид Supabase хүснэгтэд хадгалагдаж, бүх зочин нэг самбар хардаг.</p>
+          <div class="tag-row"><span>Vanilla JS</span><span>CSS Grid</span><span>Supabase REST</span><span>RLS</span></div>
+          <div class="link-row">
+            <a class="button button-primary" href="https://coffee-journey-ismd.vercel.app" target="_blank" rel="noopener noreferrer">Сайт үзэх ↗</a>
+            <a class="button button-ghost" href="https://github.com/b22fa1278/coffee-journey" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section class="section-shell skills-section" id="skills">
@@ -103,10 +134,11 @@
         <div><span class="skill-icon">◇</span><div><strong>Вэб хөгжүүлэлт</strong><p>HTML, CSS, JavaScript · интерактив UI, өгөгдөл боловсруулах</p></div><span class="skill-index">01</span></div>
         <div><span class="skill-icon">▤</span><div><strong>Программ ба өгөгдөл</strong><p>C# WinForms, SQL Server · хэрэглэгчийн эрх, бүртгэлийн логик</p></div><span class="skill-index">02</span></div>
         <div><span class="skill-icon">⌘</span><div><strong>Системийн шинжилгээ, загварчлал</strong><p>Use Case, Activity, Sequence, State · системийн урсгал дүрслэх</p></div><span class="skill-index">03</span></div>
+        <div><span class="skill-icon">✦</span><div><strong>Full-stack вэб</strong><p>Next.js, React, TypeScript, Supabase (Auth, Postgres, RLS) · Vercel дээр байршуулах</p></div><span class="skill-index">04</span></div>
       </div></div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="contact-inner"><div><p class="section-kicker">END OF TRANSMISSION?</p><h2>Системээс гарсан ч<br><em>холбоотой байя.</em></h2><p>Төсөл, санаа эсвэл хамтран суралцах талаар ярилцахад нээлттэй.</p></div><div class="contact-card"><small>DIRECT CONNECTION</small><a href="mailto:boldtsewelmaa2@gmail.com">boldtsewelmaa2@gmail.com</a><div class="contact-actions"><a class="button button-primary" href="mailto:boldtsewelmaa2@gmail.com">Имэйл бичих</a><button type="button" class="button button-ghost" id="copyEmail">Хаяг хуулах</button></div><span id="copyFeedback" class="copy-feedback" role="status" aria-live="polite">И-мэйл хаяг нийтэд нээлттэй.</span></div></div></section>
+    <section class="contact-section" id="contact"><div class="contact-inner"><div><p class="section-kicker">END OF TRANSMISSION?</p><h2>Системээс гарсан ч<br><em>холбоотой байя.</em></h2><p>Төсөл, санаа эсвэл хамтран суралцах талаар ярилцахад нээлттэй.</p></div><div class="contact-card"><small>DIRECT CONNECTION</small><a href="mailto:boldtsewelmaa2@gmail.com">boldtsewelmaa2@gmail.com</a><div class="contact-actions"><a class="button button-primary" href="mailto:boldtsewelmaa2@gmail.com">Имэйл бичих</a><button type="button" class="button button-ghost" id="copyEmail">Хаяг хуулах</button></div><div class="contact-links"><a href="https://github.com/b22fa1278" target="_blank" rel="noopener noreferrer"><span>GH</span>github.com/b22fa1278 ↗</a></div><span id="copyFeedback" class="copy-feedback" role="status" aria-live="polite">И-мэйл хаяг нийтэд нээлттэй.</span></div></div></section>
 
     <section class="support-section" id="support" aria-labelledby="supportTitle">
       <div class="support-inner">
@@ -170,6 +202,9 @@
             <button type="button" class="world-portal portal-rental" data-portal="rental" aria-label="RentalSystem портал руу орох">
               <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>02 / MANAGEMENT</small><b>ONLINE</b></span><span class="portal-symbol">▤</span><strong>RentalSystem</strong><small class="portal-subtitle">ROLE / DATABASE</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
             </button>
+            <button type="button" class="world-portal portal-study" data-portal="study" aria-label="StudyMate портал руу орох">
+              <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>04 / FULL-STACK</small><b>LIVE</b></span><span class="portal-symbol">✦</span><strong>StudyMate</strong><small class="portal-subtitle">NEXT.JS / SUPABASE</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
+            </button>
             <button type="button" class="world-portal portal-course" data-portal="course" aria-label="CourseFlow портал руу орох">
               <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>03 / SYSTEM DESIGN</small><b>ONLINE</b></span><span class="portal-symbol">⌘</span><strong>CourseFlow</strong><small class="portal-subtitle">UML / PROCESS MAP</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
             </button>
@@ -191,15 +226,16 @@
       <section class="world-hub-info" id="hubInfo" aria-labelledby="hubTitle">
         <div class="hud-eyebrow"><i></i> YOU ARE HERE / WORLD 01</div>
         <h2 id="hubTitle">SYSTEM<br><em>HUB.</em></h2>
-        <p>Гурван порталын аль нэгээр орж, системийн дөрвөн зангилааг судлаарай. Орчныг хулганаар чирж эргүүлж болно.</p>
-        <div class="hub-quick-list" role="group" aria-label="Төсөл рүү шууд орох"><button type="button" data-quick-portal="shop"><span>◇</span> Shop.mn</button><button type="button" data-quick-portal="rental"><span>▤</span> RentalSystem</button><button type="button" data-quick-portal="course"><span>⌘</span> CourseFlow</button></div>
-        <div class="world-hub-counter"><strong>03</strong><span>PORTALS AVAILABLE</span></div>
+        <p>Дөрвөн порталын аль нэгээр орж, системийн дөрвөн зангилааг судлаарай. Орчныг хулганаар чирж эргүүлж болно.</p>
+        <div class="hub-quick-list" role="group" aria-label="Төсөл рүү шууд орох"><button type="button" data-quick-portal="shop"><span>◇</span> Shop.mn</button><button type="button" data-quick-portal="rental"><span>▤</span> RentalSystem</button><button type="button" data-quick-portal="course"><span>⌘</span> CourseFlow</button><button type="button" data-quick-portal="study"><span>✦</span> StudyMate</button></div>
+        <div class="world-hub-counter"><strong>04</strong><span>PORTALS AVAILABLE</span></div>
       </section>
 
       <aside class="world-detail-panel" id="worldDetail" aria-label="Төслийн аяллын тайлбар" hidden>
         <div class="detail-top"><button type="button" class="back-to-hub" id="backToHub">Хаб руу буцах</button><span id="detailProjectType">01 / E-COMMERCE</span></div>
         <div class="detail-title-line"><span id="detailSymbol" aria-hidden="true">◇</span><div><small>PROJECT ENVIRONMENT</small><h2 id="detailProjectTitle">Shop.mn</h2></div></div>
         <p id="detailProjectSummary" class="detail-summary"></p>
+        <div class="detail-links" id="detailLinks" hidden></div>
         <div class="detail-progress-header"><span>СИСТЕМИЙН ЗАМ</span><strong id="detailProgress">01 / 04</strong></div>
         <div class="stage-selector" role="group" aria-label="Үе шат сонгох">
           <button type="button" data-stage-select="0" aria-pressed="true">INPUT</button>
@@ -222,6 +258,15 @@
           <div class="demo-content" data-demo="course" hidden>
             <div class="course-demo-select"><button type="button" data-demo-course="0">Нэвтрэх</button><button type="button" data-demo-course="1">Сонгох</button><button type="button" data-demo-course="2">Батлах</button></div>
             <div class="role-demo-display"><strong id="demoCourseTitle"></strong><p id="demoCourseText"></p></div>
+          </div>
+          <div class="demo-content" data-demo="study" hidden>
+            <button type="button" class="flash-card" id="flashCard" aria-pressed="false">
+              <span class="flash-side flash-front"><small>АСУУЛТ · дарж эргүүл</small><strong id="flashQuestion"></strong></span>
+              <span class="flash-side flash-back"><small>ХАРИУЛТ</small><strong id="flashAnswer"></strong></span>
+            </button>
+            <div class="flash-actions"><button type="button" data-flash="miss">Мартсан</button><button type="button" data-flash="hit">Мэдсэн</button></div>
+            <div class="flash-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="flash-status" id="flashStatus" role="status"></p>
           </div>
           <p class="demo-disclaimer">Энэ нь системийн логикийг ойлгуулах жишээ демо.</p>
         </div>

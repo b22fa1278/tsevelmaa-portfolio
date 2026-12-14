@@ -288,3 +288,66 @@ h2,h3,p{overflow-wrap:break-word}
 }
 @media(max-width:400px){.hero h1{font-size:50px}.hero-actions .button{flex:1}.hero-world-preview{min-height:335px}.preview-core{width:80px;height:80px;margin:-40px}.preview-core b{font-size:34px}.preview-project span{font-size:8px}.world-hub-info>p{max-width:200px}.hub-quick-list button{font-size:9px}.world-camera{--scene-scale:.59}.world-detail-panel{max-height:48svh}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* ---- 04 StudyMate портал, онцлох бүтээл, холбоосууд ---- */
+.mini-study{bottom:16%;left:9%}
+.portal-shop{--x:-232px;--y:-26px;--z:25px;--door-angle:13deg}
+.portal-rental{--x:2px;--y:-104px;--z:-120px}
+.portal-study{--x:242px;--y:-104px;--z:-120px;--door-angle:0deg;--portal-accent:#ffb38a}
+.portal-course{--x:476px;--y:-26px;--z:25px;--door-angle:-13deg}
+
+.project-feature{max-width:1440px;margin:0 auto 19px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#0d2a39;border:1px solid #4f6e5c;border-radius:13px;overflow:hidden;transition:border-color .25s}
+.project-feature:hover{border-color:#ffb38a}
+.feature-shot{position:relative;min-height:300px;background:#081a24;overflow:hidden}
+.feature-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .6s}
+.project-feature:hover .feature-shot img{transform:scale(1.03)}
+.feature-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,#0d2a39);pointer-events:none}
+.feature-badge{position:absolute;left:16px;top:16px;z-index:1;font:600 10px var(--mono);letter-spacing:.08em;color:#2b1608;background:#ffb38a;border-radius:5px;padding:6px 9px}
+.feature-body{padding:32px 34px;display:flex;flex-direction:column}
+.feature-body h3{font-size:clamp(30px,3vw,44px);letter-spacing:-.055em;margin:10px 0 10px}
+.feature-body p{color:#adc0c8;font-size:14px;line-height:1.85;margin:0}
+.link-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.link-row .button{min-height:44px;padding:10px 16px;font-size:12px}
+.project-extra{max-width:1440px;margin:19px auto 0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;background:#0b2331;border:1px dashed #3d5d6c;border-radius:13px;padding:18px}
+.project-extra img{width:100%;height:auto;border-radius:9px;border:1px solid #2f4b58;display:block}
+.project-extra h3{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.05em;margin:8px 0}
+.project-extra p{color:#adc0c8;font-size:14px;line-height:1.8;margin:0}
+.project-extra .tag-row{margin:18px 0}
+
+.detail-links{display:flex;gap:8px;margin:-8px 0 20px}
+.detail-links a{flex:1;text-align:center;border:1px solid #ffb38a;color:#ffd2b8;border-radius:6px;padding:9px 8px;font:700 11px var(--sans)}
+.detail-links a:first-child{background:#ffb38a;color:#2b1608}
+.detail-links a:hover{filter:brightness(1.1)}
+
+.contact-links{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+.contact-links a{display:inline-flex;align-items:center;gap:10px;font:600 13px var(--mono);color:#d8ecef;border-bottom:1px solid #4a6a74;padding:4px 0}
+.contact-links a:hover{color:var(--lime);border-color:var(--lime)}
+.contact-links span{display:grid;place-items:center;width:26px;height:26px;border-radius:6px;background:#d2ff76;color:#0d221f;font:800 10px var(--mono)}
+
+/* Leitner картын демо */
+.flash-card{position:relative;display:block;width:100%;height:112px;border:0;padding:0;background:none;perspective:700px;cursor:pointer}
+.flash-side{position:absolute;inset:0;border-radius:6px;padding:12px 13px;display:flex;flex-direction:column;justify-content:center;gap:6px;text-align:left;backface-visibility:hidden;transition:transform .5s;border:1px solid #c2dacc}
+.flash-front{background:#fff}
+.flash-back{background:#2b715a;color:#fff;transform:rotateY(180deg);border-color:#2b715a}
+.flash-card.is-flipped .flash-front{transform:rotateY(-180deg)}
+.flash-card.is-flipped .flash-back{transform:rotateY(0)}
+.flash-side small{font:600 9px var(--mono);letter-spacing:.06em;opacity:.7}
+.flash-side strong{font-size:13px;line-height:1.45}
+.flash-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.flash-actions button{min-height:32px;border-radius:5px;font-size:11px;font-weight:800;border:1px solid #a9c8b7;background:#fff;color:#315f51}
+.flash-actions button[data-flash="hit"]{background:#226a57;border-color:#226a57;color:#fff}
+.flash-boxes{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:10px}
+.flash-boxes i{height:8px;border-radius:3px;background:#d0e5da;transition:background .3s}
+.flash-boxes i.on{background:#2b715a}
+.flash-status{font-size:11px;color:#3b6658;margin:7px 0 0}
+
+@media(max-width:1200px){.portal-shop{--x:-215px}.portal-rental{--x:10px}.portal-study{--x:232px}.portal-course{--x:452px}}
+@media(max-width:1000px){.project-feature{grid-template-columns:1fr}.feature-shot{min-height:260px}.feature-shot::after{background:linear-gradient(0deg,#0d2a39,transparent 40%)}.project-extra{grid-template-columns:1fr}
+  .portal-shop{--x:-300px}.portal-rental{--x:-60px}.portal-study{--x:180px}.portal-course{--x:420px}}
+@media(max-width:700px){.feature-body{padding:22px}.project-extra{padding:14px;gap:16px}.link-row .button{flex:1}
+  .world-portal{width:200px;height:250px;margin:-125px 0 0 -100px}
+  .portal-rental{--x:-112px;--y:20px;--z:-60px;--door-angle:6deg}.portal-study{--x:112px;--y:20px;--z:-60px;--door-angle:-6deg}
+  .portal-shop{--x:-112px;--y:305px;--z:0px;--door-angle:6deg}.portal-course{--x:112px;--y:305px;--z:0px;--door-angle:-6deg}
+  .hub-quick-list{grid-template-columns:repeat(2,1fr)}.mini-study{left:2%;bottom:14%}}
+@media(prefers-reduced-motion:reduce){.flash-side{transition:none}}
+@media(min-width:1001px){.immersive.project-mode .project-room{transform:translateX(-170px)}}

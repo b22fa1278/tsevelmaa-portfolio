@@ -40,8 +40,31 @@
         { title: "Сонголтын төлөв хадгалах", text: "Зөвшөөрөгдсөн сонголт холбогдох өгөгдөл, төлөвтэйгээ холбогдож бүртгэгдэнэ. Үүнийг UML диаграммаар дүрслэж болно.", tag: "STATE / UML" },
         { title: "Баталгаажсан үр дүн", text: "Оюутанд сонголтын төлөв, үр дүнг харуулна. Доорх демо нь үйл явцын гурван төлөвийг энгийнээр дүрсэлнэ.", tag: "CONFIRMATION VIEW" }
       ]
+    },
+    study: {
+      name: "StudyMate",
+      type: "04 / FULL-STACK",
+      symbol: "✦",
+      summary: "Оюутны хуваарь, ажил, тэмдэглэл, давтлагыг нэг дор төлөвлөдөг, бодитоор ажиллаж буй вэб апп. Хичээлийн төслөөр хийсэн хамгийн том системээ дотроос нь харуулъя.",
+      links: [
+        { label: "Сайт үзэх ↗", href: "https://study-mate-ismd.vercel.app" },
+        { label: "GitHub ↗", href: "https://github.com/b22fa1278/StudyMate" }
+      ],
+      steps: [
+        { title: "Нэвтрээд ажил нэмэх", text: "Хэрэглэгч Supabase Auth-аар нэвтэрч, хичээл, хийх ажил, тэмдэглэлээ оруулна. Гарчиг хоосон бол форм хадгалахгүй.", tag: "AUTH + FORM" },
+        { title: "Хэн юуг харж болох вэ", text: "Middleware нэвтрээгүй хүнийг login руу буцаана. Өгөгдлийн санд RLS бодлого user_id = auth.uid() байвал л мөрийг харуулна.", tag: "MIDDLEWARE · RLS" },
+        { title: "18 хүснэгт, нэг схем", text: "Хичээл → ажил нь 1:N, хэрэглэгч ↔ бүлэг нь group_members хүснэгтээр N:M. Төлбөр, давтлагын карт ч тусдаа хүснэгттэй.", tag: "POSTGRES · ERD" },
+        { title: "Давтлага ба ачааллын зураг", text: "Leitner аргаар карт бүр 1–5 хайрцагт шилжиж, мэдсэн тусмаа хожуу давтагдана. Доорх картыг эргүүлж туршаарай.", tag: "LEITNER · HEATMAP" }
+      ]
     }
   };
+
+  const flashCards = [
+    { q: "RLS гэж юу вэ?", a: "Мөр бүрийн хамгаалалт: зөвхөн user_id = auth.uid() мөрийг харуулна." },
+    { q: "1:N холбооны жишээ?", a: "Нэг хичээлд олон хийх ажил (courses → tasks)." },
+    { q: "Middleware юу хийдэг вэ?", a: "Хүсэлт бүрийн өмнө нэвтэрсэн эсэхийг шалгаж, үгүй бол /login руу шилжүүлнэ." }
+  ];
+  const leitnerDays = [1, 2, 4, 8, 16];
 
   const roles = {
     tenant: { title: "Байр хайж, хүсэлт илгээх", text: "Түрээслэгч нээлттэй заруудаас байр сонгож, хүсэлт гаргана." },
@@ -74,7 +97,10 @@
     cartCount: 0,
     cartTotal: 0,
     rentalRole: "tenant",
-    courseStep: 0
+    courseStep: 0,
+    flashIndex: 0,
+    flashBox: 1,
+    flashFlipped: false
   };
   let travelStartTimer = null;
   let travelEndTimer = null;
@@ -149,6 +175,17 @@
     $("#detailProjectTitle").textContent = project.name;
     $("#detailProjectType").textContent = project.type;
     $("#detailProjectSummary").textContent = project.summary;
+    const links = $("#detailLinks");
+    links.replaceChildren();
+    (project.links || []).forEach((link) => {
+      const a = document.createElement("a");
+      a.href = link.href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = link.label;
+      links.append(a);
+    });
+    links.hidden = !project.links;
     $("#detailSymbol").textContent = project.symbol;
     $("#roomSymbol").textContent = project.symbol;
     $("#roomCoreLabel").textContent = project.name.toUpperCase();
@@ -241,6 +278,15 @@
       el.setAttribute("aria-pressed", String(el.dataset.demoRole === state.rentalRole));
     });
 
+    const card = flashCards[state.flashIndex];
+    $("#flashQuestion").textContent = card.q;
+    $("#flashAnswer").textContent = card.a;
+    $("#flashCard").classList.toggle("is-flipped", state.flashFlipped);
+    $("#flashCard").setAttribute("aria-pressed", String(state.flashFlipped));
+    $$(".flash-boxes i").forEach((el, i) => el.classList.toggle("on", i < state.flashBox));
+    const days = leitnerDays[state.flashBox - 1];
+    $("#flashStatus").textContent = "Хайрцаг " + state.flashBox + " / 5 · дараагийн давталт " + days + " өдрийн дараа";
+
     const course = courseStates[state.courseStep];
     $("#demoCourseTitle").textContent = course.title;
     $("#demoCourseText").textContent = course.text;
@@ -296,6 +342,19 @@
     });
   });
 
+  $("#flashCard").addEventListener("click", () => {
+    state.flashFlipped = !state.flashFlipped;
+    renderDemos();
+  });
+  $$("[data-flash]").forEach((el) => {
+    el.addEventListener("click", () => {
+      state.flashBox = el.dataset.flash === "hit" ? Math.min(5, state.flashBox + 1) : 1;
+      state.flashIndex = (state.flashIndex + 1) % flashCards.length;
+      state.flashFlipped = false;
+      setStage(3);
+    });
+  });
+
   viewport.addEventListener("pointerdown", (event) => {
     if (!state.open || state.traveling || event.target.closest("button")) return;
     if (event.button !== undefined && event.button !== 0) return;
@@ -335,7 +394,7 @@
     else if (key === "d" || key === "arrowright") changeCamera(10, 0, 0);
     else if (key === "w" || key === "arrowup") changeCamera(0, 0, 35);
     else if (key === "s" || key === "arrowdown") changeCamera(0, 0, -35);
-    else if (!state.project && ["1", "2", "3"].includes(key)) enterProject(["shop", "rental", "course"][Number(key) - 1]);
+    else if (!state.project && ["1", "2", "3", "4"].includes(key)) enterProject(["shop", "rental", "course", "study"][Number(key) - 1]);
     else if (state.project && ["1", "2", "3", "4"].includes(key)) setStage(Number(key) - 1);
     else return;
     event.preventDefault();
