@@ -344,7 +344,7 @@ h2,h3,p{overflow-wrap:break-word}
 @media(max-width:1200px){.portal-shop{--x:-215px}.portal-rental{--x:10px}.portal-study{--x:232px}.portal-course{--x:452px}}
 @media(max-width:1000px){.project-feature{grid-template-columns:1fr}.feature-shot{min-height:260px}.feature-shot::after{background:linear-gradient(0deg,#0d2a39,transparent 40%)}.project-extra{grid-template-columns:1fr}
   .portal-shop{--x:-300px}.portal-rental{--x:-60px}.portal-study{--x:180px}.portal-course{--x:420px}}
-@media(max-width:700px){.feature-body{padding:22px}.project-extra{padding:14px;gap:16px}.link-row .button{flex:1}
+@media(max-width:700px){.feature-body{padding:22px}.project-extra{padding:14px;gap:16px}.link-row .button{flex:1 1 40%;white-space:nowrap}
   .world-portal{width:200px;height:250px;margin:-125px 0 0 -100px}
   .portal-rental{--x:-112px;--y:20px;--z:-60px;--door-angle:6deg}.portal-study{--x:112px;--y:20px;--z:-60px;--door-angle:-6deg}
   .portal-shop{--x:-112px;--y:305px;--z:0px;--door-angle:6deg}.portal-course{--x:112px;--y:305px;--z:0px;--door-angle:-6deg}

@@ -1,82 +1,67 @@
-# Цэвэлмаа — 3D System Explorer + QPay (Vercel)
+# Цэвэлмаа — System Explorer
 
-Энэ нь анхны 3D портфолиог хэвээр үлдээж, сайн дурын дэмжлэг авах Botxon/QPay хэсэг нэмсэн **Vercel-д зориулсан хувилбар** юм. Эх сурвалжийн 3D аялал болон бүх төслийн демо өөрчлөгдөөгүй. Одоогийн `chatgpt.site` хувилбар өөрчлөгдөхгүй.
+SWE334 Интернэт програмчлал · Бие даалт 2 · Хувийн портфолио вэбсайт.
 
-## 1. Vercel дээр байршуулах
+Энэ портфолио нь бүтээлүүдээ жагсаалт хэлбэрээр биш, **дотор нь орж аялдаг жижиг 3D ертөнц** болгон харуулдаг. Систем бүрийг INPUT → LOGIC → DATA → OUTPUT гэсэн дөрвөн зангилаагаар задалж, зочин өөрөө товшиж туршдаг жижиг демотой.
 
-Хоёр сонголттой:
+## Бүтээлч санаа
 
-### Одоо байгаа Vercel төслийг шинэчлэх (хуучин хаягаа хадгална)
-
-ZIP-ийг компьютер дээрээ задлаад төслийн бүх файлыг агуулсан хавтсыг Terminal-аар нээнэ. Node.js суусан бол:
-
-```bash
-npm install -g vercel
-vercel login
-vercel link
-vercel deploy --prod
-```
-
-`vercel link` асуухад **existing project**-ийг сонгож, өмнө QPay environment variable оруулсан төслөө заана. **Шинэ project үүсгэж болохгүй**. Амжилттай deployment-ийн дараа өмнөх Vercel хаяг шинэ кодоор ажиллана. Өмнө нь Production-д хадгалсан Botxon нууц түлхүүрийг шинэ ZIP-д оруулах шаардлагагүй.
-
-GitHub холбоотой төсөл бол эдгээр файлыг хуучин repository-д нь commit/push хийнэ; Vercel автоматаар шинэ deployment үүсгэнэ.
-
-### Анх удаа байрлуулах
-
-**GitHub ашиглах:** ZIP-ийг задлаад энэ хавтасны бүх файл (index.html, app.js, styles.css, donation.js, donation.css, api/, package.json, vercel.json) бүхий шинэ GitHub repository үүсгэнэ. [Vercel](https://vercel.com/new) → **Add New → Project** → repository-г сонгоно. Framework Preset нь **Other**, Root Directory нь repository-ийн үндсэн хавтас байна. Build Command шаардахгүй.
-
-**Vercel CLI ашиглах:** Node.js суулгасан бол Terminal дээр:
-
-```bash
-npm install -g vercel
-cd tsevelmaa-vercel-qpay
-vercel login
-vercel --prod
-```
-
-`api/` доторх файл бүр Vercel-ийн сервер талын Function болж ажиллана. Зөвхөн `index.html`-ийг компьютер дээрээ нээхэд API ажиллахгүй, Vercel-д байршуулах шаардлагатай.
-
-## 2. Botxon-ийн нууц түлхүүр оруулах
-
-Vercel Dashboard → төслийн **Settings → Environment Variables** хэсэгт дараах гурван утгыг оруулна:
-
-| Нэр | Утга |
+| Санаа | Хэрхэн хэрэгжүүлсэн |
 | --- | --- |
-| `BOTXON_GATEWAY_URL` | `https://botxon.chat` |
-| `BOTXON_GATEWAY_KEY` | Botxon-оос авсан `gw_live_…` API key |
-| `BOTXON_WEBHOOK_SECRET` | Botxon-оос авсан `whsec_…` webhook secret |
+| **3D System Hub** | Three.js биш, зөвхөн CSS `perspective`, `transform-style: preserve-3d`, `translate3d`-аар хийсэн. Хулганаар чирж эргүүлэх, W/S-ээр ойртох, 1–4 товчоор портал руу шууд орно. |
+| **Систем бүр 4 зангилаатай** | Shop.mn, RentalSystem, CourseFlow, StudyMate тус бүрийг оролт, логик, өгөгдөл, үр дүнгээр нь тайлбарлана. |
+| **Ажилладаг мини демо** | Сагсанд бараа нэмэх, үүрэг солих, хичээл сонгох төлөв, StudyMate-ийн Leitner давтлагын карт (эргүүлж, «Мэдсэн/Мартсан» дарахад 1–5 хайрцагт шилжинэ). |
+| **Нуугдмал консол (easter egg)** | `` ` `` товч эсвэл footer дахь `›_` товчоор терминал нээгдэнэ: `help`, `whoami`, `ls`, `open study`, `skills`, `contact`… бас нэг нууц команд бий. |
+| **Өөрийн брэнд** | «Ц» лого, lime + teal өнгө, DM Mono + Manrope фонт, бүх график CSS ба Unicode тэмдгээр зурсан. |
 
-Production орчинд тохируулаад хадгална. **Secret** төрлийн утгаар хадгалахыг зөвлөж байна. Түлхүүрүүдийг `.env.example` дотор оруулахгүй, GitHub эсвэл HTML/JS файлуудад нийтлэхгүй. Тохиргоо нэмсний дараа Vercel дээр **Redeploy** хийх шаардлагатай.
+## Заавал байх 5 зүйл
 
-## 3. Webhook URL тохируулах
+| Шаардлага | Хаана |
+| --- | --- |
+| Нэр, чиглэл, нэг өгүүлбэр | Нүүр хэсэг (`#top`) |
+| Миний тухай, ур чадвар | `#about`, `#skills` |
+| 3+ бүтээл: зураг, тайлбар, холбоос | `#projects`: StudyMate (сайт + GitHub), Coffee Journey (сайт + GitHub), Shop.mn, RentalSystem, CourseFlow (3D демо) |
+| Холбоо барих | `#contact`: и-мэйл, GitHub |
+| Responsive, байршуулалт | 1000px, 700px, 400px-ийн media query; утсан дээр порталууд 2×2. Vercel дээр байршсан |
 
-Vercel Production домэйн тодорхой болсны дараа Botxon-д бүртгэлтэй webhook хаягаа дараах байдлаар тохируулна:
+## Технологи
 
-```text
-https://ТАНЫ-САЙТ.vercel.app/api/botxon-webhook
+- HTML, CSS, JavaScript (сан, framework ашиглаагүй)
+- CSS 3D transform, CSS animation
+- Vercel Serverless Functions (`api/`): QPay дэмжлэгийн нэхэмжлэл үүсгэх, төлөв шалгах, webhook
+- `qrcode` npm сан: QR зураг үүсгэх
+
+## Файлын бүтэц
+
+```
+index.html        бүх хэсэг ба 3D ертөнцийн бүтэц
+styles.css        загвар, 3D байрлал, responsive
+app.js            3D камер, портал, үе шат, демонууд
+console.js        нуугдмал системийн консол
+donation.js/.css  QPay дэмжлэгийн хэсэг
+api/              Vercel serverless функцүүд
+assets/           бүтээлүүдийн дэлгэцийн зураг
+tests/            API тест (жинхэнэ мөнгө ашиглахгүй)
 ```
 
-Botxon дээр webhook хаягийг өөрчлөх хэсэг байхгүй бол Botxon-ийн дэмжлэгээс шинэ хаяг тохируулах аргыг асуугаарай.
+## Ажиллуулах
 
-Webhook-ийн гарын үсгийг server-side HMAC SHA-256-аар шалгана. Энэ хялбар дэмжлэгийн сайт webhook ирснийг бүртгэлийн өгөгдлийн санд хадгалахгүй, харин харагдаж буй төлбөрийн төлөвийг Botxon-ийн **GET `/invoices/{id}`**-ээр серверээс шалгадаг. Бүрэн санхүүгийн гүйлгээний бүртгэл, тайлан хэрэгтэй бол мэдээллийн сан нэмж хөгжүүлэх шаардлагатай.
+`index.html`-ийг хөтчөөр нээхэд л портфолио ажиллана. QPay хэсэг зөвхөн Vercel дээр (API функцтэй) ажиллана.
 
-## 4. Турших
+```bash
+npm install
+npm test        # API тест
+```
 
-1. Vercel сайт руу орж **Дэмжих** хэсгийг нээнэ.
-2. 1,000₮–5,000,000₮ хооронд дүн оруулна.
-3. **QPay-ээр дэмжих** → Botxon нэхэмжлэл үүсгээд QR эсвэл QPay холбоос харуулна. Gateway зөвхөн `qrText` өгсөн ч сервер QR зургийг үүсгэж харуулна.
-4. Бодит төлбөр хийсний дараа сайт дөрвөн секунд тутамд төлөвийг шалгаад `paid` бол талархлын мессеж харуулна. 10 минутын дараа автомат шалгалт зогсоно; гараар дахин шалгаж болно.
+## Байршуулах (Vercel)
 
-**Анхаар:** Жинхэнэ төлбөрийг энд туршаагүй. Production-д байршуулсны дараа Botxon-оос зөвшөөрсөн бага дүнгээр шалгаж, өөрийн дансанд орсон эсэхийг баталгаажуулах хэрэгтэй. Шалгалтгүйгээр бусдад төлбөрийн холбоос нийтлэх хэрэггүй.
+1. Vercel → Add New → Project → энэ репог сонгоно. Framework Preset: **Other**, Build command шаардлагагүй.
+2. QPay дэмжлэг ашиглах бол Settings → Environment Variables-д `BOTXON_GATEWAY_URL`, `BOTXON_GATEWAY_KEY`, `BOTXON_WEBHOOK_SECRET`-ийг **Sensitive** төрлөөр нэмнэ. Утгыг код болон GitHub-д хэзээ ч бичихгүй (`.env.example`-д зөвхөн нэр нь бий).
+3. Webhook хаяг: `https://<домэйн>/api/botxon-webhook`. Гарын үсгийг HMAC SHA-256-аар шалгана.
 
-## Файлууд
+## Эх сурвалж
 
-- `index.html`, `styles.css`, `app.js`, `favicon.svg` — 3D портфолиогийн эх хувилбар.
-- `donation.css`, `donation.js` — QPay дэмжлэгийн UI.
-- `api/create-invoice.js` — Botxon нэхэмжлэл үүсгэх, `qrText`-ээс QR зураг гаргах; нууц түлхүүр браузер руу явуулахгүй.
-- `api/payment-status.js` — төлбөрийг серверээс шалгах.
-- `api/botxon-webhook.js` — webhook гарын үсэг шалгах.
-- `.env.example` — нууцын **зөвхөн нэршил**, жишээ утга.
-- `tests/gateway.test.js` — жинхэнэ мөнгө ашиглахгүй API тестүүд.
-
-Тестийг Node.js 20+ дээр `npm test` гэж ажиллуулна.
+- Фонт: [DM Mono](https://fonts.google.com/specimen/DM+Mono), [Manrope](https://fonts.google.com/specimen/Manrope) — Google Fonts (SIL Open Font License)
+- `assets/` доторх зургууд нь миний өөрийн StudyMate болон Coffee Journey төслийн дэлгэцийн зураг
+- Дүрс тэмдэг: Unicode тэмдэгт (◇ ▤ ⌘ ✦ ✳)
+- Хөгжүүлэлтэд AI хэрэгсэл (ChatGPT, Claude) ашигласан
