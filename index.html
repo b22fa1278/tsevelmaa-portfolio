@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07131d">
+  <meta name="description" content="Цэвэлмаагийн 3D System Explorer портфолио — систем бүрийн оролт, логик, өгөгдөл, үр дүнгээр аялж танилцаарай.">
+  <title>Цэвэлмаа — System Explorer / 3D Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="donation.css">
+  <script src="app.js" defer></script>
+  <script src="donation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Цэвэлмаа — эхлэл">
+      <span class="brand-mark">Ц</span>
+      <span class="brand-word">ЦЭВЭЛМАА <small>SYSTEM EXPLORER</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Үндсэн цэс">
+      <a href="#about">Миний тухай</a>
+      <a href="#projects">Төслүүд</a>
+      <a href="#skills">Ур чадвар</a>
+      <a href="#support">Дэмжих</a>
+      <a href="#contact">Холбоо барих</a>
+    </nav>
+    <button class="nav-launch" type="button" data-enter-world>3D АЯЛАЛ <span class="nav-launch-dot" aria-hidden="true"></span></button>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-signal"></span> PORTFOLIO 2026 <span class="eyebrow-line"></span> INTERACTIVE WORLD</div>
+          <p class="hero-salute">Сайн уу, би</p>
+          <h1>Цэвэлмаа<span class="hero-period">.</span></h1>
+          <div class="role-line"><span class="role-indicator">SYS</span><p>Мэдээллийн системийн <strong>менежментийн оюутан</strong></p></div>
+          <p class="hero-description">Системийг зөвхөн гаднаас нь харах биш, дотор нь ямар логик ажиллаж байгааг судлах дуртай. Миний хийсэн гурван төслийг энэ удаа <em>3D ертөнцөөр аялж</em> танилцаарай.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" data-enter-world><span class="btn-orbit" aria-hidden="true">◇</span> 3D ертөнцөд орох</button>
+            <a class="button button-ghost" href="#projects">Төслүүдтэй танилцах</a>
+          </div>
+          <div class="hero-bottom"><span>03 <small>СИСТЕМ</small></span><i></i><span>04 <small>ҮЕ ШАТ</small></span><i></i><span>∞ <small>СУДЛАХ ЗАМ</small></span></div>
+        </div>
+        <button class="hero-world-preview" type="button" data-enter-world aria-label="3D System Explorer орчныг нээх">
+          <span class="preview-corner corner-tl" aria-hidden="true"></span><span class="preview-corner corner-br" aria-hidden="true"></span>
+          <span class="preview-header"><span>◈ WORLD_01 / SYSTEM HUB</span><span class="preview-live"><i></i> ONLINE</span></span>
+          <span class="preview-sky" aria-hidden="true">
+            <span class="preview-orbit orbit-one"></span><span class="preview-orbit orbit-two"></span>
+            <span class="preview-core"><b>Ц</b><small>EXPLORE</small></span>
+            <span class="preview-project mini-shop"><i>◇</i><span>SHOP.MN<small>ECOMMERCE</small></span></span>
+            <span class="preview-project mini-rental"><i>▤</i><span>RENTALSYSTEM<small>MANAGEMENT</small></span></span>
+            <span class="preview-project mini-course"><i>⌘</i><span>COURSEFLOW<small>UML / DESIGN</small></span></span>
+            <span class="preview-floor"></span>
+          </span>
+          <span class="preview-footer"><span><i class="preview-light"></i> 3 ПОРТАЛ ИДЭВХТЭЙ</span><strong>ДОТОГШ АЯЛАХ</strong></span>
+        </button>
+      </div>
+      <p class="hero-scroll"><span></span> ДООШ ҮРГЭЛЖЛҮҮЛЭХ</p>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>INPUT</span><b>✳</b><span>LOGIC</span><b>✳</b><span>DATA</span><b>✳</b><span>OUTPUT</span><b>✳</b><span>EXPLORE</span><b>✳</b><span>INPUT</span><b>✳</b><span>LOGIC</span><b>✳</b><span>DATA</span><b>✳</b><span>OUTPUT</span><b>✳</b><span>EXPLORE</span><b>✳</b></div></div>
+
+    <section class="section-shell about-section" id="about">
+      <div class="section-mark"><span>/ МИНИЙ ТУХАЙ</span><span>01 — PERSON BEHIND THE SYSTEM</span></div>
+      <div class="about-layout">
+        <div><p class="section-kicker">WHO IS EXPLORING?</p><h2>Асуулт асууж,<br><em>учрыг нь олдог.</em></h2></div>
+        <div class="about-right">
+          <p>Намайг Цэвэлмаа гэдэг. Би мэдээллийн системийн менежментийн чиглэлээр суралцдаг. Нэг дэлгэцийн цаана хэрэглэгчийн үйлдэл, өгөгдөл, шийдвэр яаж холбогдож байгааг ойлгох нь надад хамгийн сонирхолтой.</p>
+          <p>Вэб хөгжүүлэлт, C# систем, өгөгдлийн сан, UML загварчлалаар ажиллахдаа зөвхөн бэлэн үр дүнгээс гадна түүнд хүрэх явцыг харуулахыг хүссэн. Тиймээс энэ портфолио ердийн төслийн жагсаалт биш, <strong>дотор нь орж үздэг жижиг ертөнц</strong> болсон.</p>
+          <div class="about-signature"><span class="signature-symbol">Ц.</span><div><strong>ЦЭВЭЛМАА</strong><small>System analysis · Development · Curiosity</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-mark"><span>/ МИНИЙ ТӨСЛҮҮД</span><span>02 — CHOOSE A PORTAL</span></div>
+      <div class="section-heading"><div><p class="section-kicker">SELECT YOUR DESTINATION</p><h2>Аль системд<br><em>аялах вэ?</em></h2></div><p>Портал бүр өөр асуудал, өөр логиктой. Нэгийг сонгоод 3D орчинд INPUT, LOGIC, DATA, OUTPUT гэсэн дөрвөн зангилаагаар нь аялж болно.</p></div>
+      <div class="project-grid">
+        <article class="project-card shop-card">
+          <div class="project-art" aria-hidden="true"><span class="art-grid"></span><span class="project-sigil">◇</span><span class="art-orbit"></span><span class="art-code">CART · CHECKOUT · ORDER</span></div>
+          <div class="project-card-body"><span class="project-number">01 / E-COMMERCE</span><h3>Shop.mn</h3><p>Бараа сагсанд нэмэхэд тоо ширхэг, нийт үнэ болон захиалгын төлөв хэрхэн өөрчлөгдөхийг судална.</p><div class="tag-row"><span>JavaScript</span><span>Cart logic</span></div><button type="button" class="project-enter" data-enter-project="shop">Shop.mn-ийн дотор орох <span class="portal-icon">◇</span></button></div>
+        </article>
+        <article class="project-card rental-card">
+          <div class="project-art" aria-hidden="true"><span class="art-grid"></span><span class="project-sigil">▤</span><span class="art-orbit"></span><span class="art-code">ROLE · PERMISSION · DATA</span></div>
+          <div class="project-card-body"><span class="project-number">02 / MANAGEMENT</span><h3>RentalSystem</h3><p>Түрээслэгч, эзэмшигч, админ гэсэн үүргээс шалтгаалж системийн үзүүлэх мэдээлэл яаж ялгаатай болохыг харна.</p><div class="tag-row"><span>C# WinForms</span><span>SQL Server</span></div><button type="button" class="project-enter" data-enter-project="rental">RentalSystem-ийн дотор орох <span class="portal-icon">▤</span></button></div>
+        </article>
+        <article class="project-card course-card">
+          <div class="project-art" aria-hidden="true"><span class="art-grid"></span><span class="project-sigil">⌘</span><span class="art-orbit"></span><span class="art-code">USE CASE · FLOW · STATE</span></div>
+          <div class="project-card-body"><span class="project-number">03 / SYSTEM DESIGN</span><h3>CourseFlow</h3><p>Хичээл сонгох үйл явцыг оролтоос баталгаажуулалт хүртэл загварчлан, UML-ын логик дарааллыг үзүүлнэ.</p><div class="tag-row"><span>UML</span><span>System analysis</span></div><button type="button" class="project-enter" data-enter-project="course">CourseFlow-ийн дотор орох <span class="portal-icon">⌘</span></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section" id="skills">
+      <div class="section-mark"><span>/ УР ЧАДВАР</span><span>03 — MY TOOLKIT</span></div>
+      <div class="skills-layout"><div><p class="section-kicker">TOOLS I LEARN WITH</p><h2>Санаанаас<br><em>систем хүртэл.</em></h2></div><div class="skills-list">
+        <div><span class="skill-icon">◇</span><div><strong>Вэб хөгжүүлэлт</strong><p>HTML, CSS, JavaScript · интерактив UI, өгөгдөл боловсруулах</p></div><span class="skill-index">01</span></div>
+        <div><span class="skill-icon">▤</span><div><strong>Программ ба өгөгдөл</strong><p>C# WinForms, SQL Server · хэрэглэгчийн эрх, бүртгэлийн логик</p></div><span class="skill-index">02</span></div>
+        <div><span class="skill-icon">⌘</span><div><strong>Системийн шинжилгээ, загварчлал</strong><p>Use Case, Activity, Sequence, State · системийн урсгал дүрслэх</p></div><span class="skill-index">03</span></div>
+      </div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="contact-inner"><div><p class="section-kicker">END OF TRANSMISSION?</p><h2>Системээс гарсан ч<br><em>холбоотой байя.</em></h2><p>Төсөл, санаа эсвэл хамтран суралцах талаар ярилцахад нээлттэй.</p></div><div class="contact-card"><small>DIRECT CONNECTION</small><a href="mailto:boldtsewelmaa2@gmail.com">boldtsewelmaa2@gmail.com</a><div class="contact-actions"><a class="button button-primary" href="mailto:boldtsewelmaa2@gmail.com">Имэйл бичих</a><button type="button" class="button button-ghost" id="copyEmail">Хаяг хуулах</button></div><span id="copyFeedback" class="copy-feedback" role="status" aria-live="polite">И-мэйл хаяг нийтэд нээлттэй.</span></div></div></section>
+
+    <section class="support-section" id="support" aria-labelledby="supportTitle">
+      <div class="support-inner">
+        <div class="support-intro">
+          <p class="section-kicker">KEEP THE SYSTEM ALIVE / QPAY</p>
+          <h2 id="supportTitle">Энэ жижиг ертөнцийг<br><em>дэмжээрэй.</em></h2>
+          <p>Миний хийж буй дараагийн төсөл, туршилтыг дэмжихийг хүсвэл хүссэн дүнгээ QPay-ээр илгээж болно. Таны дэмжлэгт баярлалаа! 💚</p>
+          <span class="support-note">Дэмжлэг нь сайн дурын, ямар нэг худалдан авалт биш.</span>
+        </div>
+
+        <div class="support-card">
+          <div class="support-card-top"><span>◈ SUPPORT / 01</span><span>QPAY · MNT</span></div>
+          <form id="donationForm">
+            <label for="donationAmount">Дэмжлэгийн дүн (₮)</label>
+            <div class="support-amounts" role="group" aria-label="Санал болгох дүн">
+              <button type="button" class="support-amount" data-amount="5000" aria-pressed="false">5,000₮</button>
+              <button type="button" class="support-amount is-selected" data-amount="10000" aria-pressed="true">10,000₮</button>
+              <button type="button" class="support-amount" data-amount="20000" aria-pressed="false">20,000₮</button>
+            </div>
+            <div class="support-input-wrap"><span>₮</span><input id="donationAmount" name="amount" type="number" inputmode="numeric" min="1000" max="5000000" step="1" value="10000" required aria-describedby="donationHint"></div>
+            <p class="support-hint" id="donationHint">1,000₮–5,000,000₮ хооронд бүхэл дүн оруулна.</p>
+            <button class="button button-primary support-pay" id="donationPay" type="submit">♡ QPay-ээр дэмжих</button>
+          </form>
+          <div class="support-feedback" id="donationFeedback" role="status" aria-live="polite" hidden></div>
+          <div class="support-payment" id="donationPayment" hidden>
+            <span class="support-payment-title">QPAY НЭХЭМЖЛЭЛ ҮҮСЛЭЭ</span>
+            <p id="donationPaymentAmount"></p>
+            <img id="donationQr" alt="QPay төлбөрийн QR код" hidden>
+            <a id="donationShortUrl" class="button button-ghost" target="_blank" rel="noopener noreferrer" hidden>Банкны апп-аар төлөх ↗</a>
+            <p class="support-hint">Банкны апп-аараа QR кодыг уншуулна уу. Төлбөрийн төлөв автоматаар шалгагдана.</p>
+            <button class="support-check" type="button" id="donationCheck">Төлбөрийг одоо шалгах</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a href="#top" class="footer-brand">Ц<span>.</span></a><span>Цэвэлмаа / System Explorer · 2026</span><a href="#top">ДЭЭШ ОЧИХ</a></footer>
+
+  <div class="immersive" id="immersive" role="dialog" aria-label="System Explorer 3D аялал" aria-modal="true" hidden>
+    <div class="space-noise" aria-hidden="true"></div>
+    <header class="world-header">
+      <div class="world-brand"><span>Ц</span><div><strong>SYSTEM EXPLORER</strong><small>ЦЭВЭЛМАА / INTERACTIVE WORLD</small></div></div>
+      <div class="world-breadcrumb"><span class="world-breadcrumb-live"></span><span id="worldBreadcrumb">WORLD 01 / SYSTEM HUB</span></div>
+      <button id="exitWorld" class="exit-world" type="button" aria-label="3D ертөнцөөс гарах">Гарах <kbd>ESC</kbd></button>
+    </header>
+    <div class="world-scene-shell">
+      <div id="worldViewport" class="world-viewport" tabindex="0" aria-label="3D орчин. Чирж эргүүлнэ, W S товчоор ойртож холдоно, портал дээр дарж орно.">
+        <div class="space-haze" aria-hidden="true"></div><div class="space-vignette" aria-hidden="true"></div>
+        <div id="worldCamera" class="world-camera">
+          <div class="world-floor" aria-hidden="true"></div>
+          <div class="world-ceiling" aria-hidden="true"></div>
+          <div class="world-horizon" aria-hidden="true"></div>
+          <div class="world-tunnel" aria-hidden="true">
+            <span class="tunnel-ring ring-one"></span><span class="tunnel-ring ring-two"></span><span class="tunnel-ring ring-three"></span><span class="tunnel-ring ring-four"></span><span class="tunnel-ring ring-five"></span>
+          </div>
+          <div class="hub-core" id="hubCore" aria-hidden="true"><span class="core-halo halo-one"></span><span class="core-halo halo-two"></span><span class="core-inner">Ц<small>HUB</small></span></div>
+          <div id="hubPortals" class="hub-portals">
+            <button type="button" class="world-portal portal-shop" data-portal="shop" aria-label="Shop.mn портал руу орох">
+              <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>01 / E-COMMERCE</small><b>ONLINE</b></span><span class="portal-symbol">◇</span><strong>Shop.mn</strong><small class="portal-subtitle">CART / ORDER ENGINE</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
+            </button>
+            <button type="button" class="world-portal portal-rental" data-portal="rental" aria-label="RentalSystem портал руу орох">
+              <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>02 / MANAGEMENT</small><b>ONLINE</b></span><span class="portal-symbol">▤</span><strong>RentalSystem</strong><small class="portal-subtitle">ROLE / DATABASE</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
+            </button>
+            <button type="button" class="world-portal portal-course" data-portal="course" aria-label="CourseFlow портал руу орох">
+              <span class="portal-shadow"></span><span class="portal-side"></span><span class="portal-face"><span class="portal-top"><small>03 / SYSTEM DESIGN</small><b>ONLINE</b></span><span class="portal-symbol">⌘</span><strong>CourseFlow</strong><small class="portal-subtitle">UML / PROCESS MAP</small><span class="portal-open">ПОРТАЛ НЭЭХ</span></span>
+            </button>
+          </div>
+          <div id="projectRoom" class="project-room" hidden>
+            <div class="room-core" aria-hidden="true"><span id="roomSymbol">◇</span><small id="roomCoreLabel">SHOP.MN</small></div>
+            <span class="room-ground-line" aria-hidden="true"></span>
+            <button type="button" class="stage-gate" data-stage-gate="0"><span class="gate-number">01</span><span class="gate-glyph">◉</span><strong>INPUT</strong><small>Оролт</small></button>
+            <button type="button" class="stage-gate" data-stage-gate="1"><span class="gate-number">02</span><span class="gate-glyph">◇</span><strong>LOGIC</strong><small>Боловсруулалт</small></button>
+            <button type="button" class="stage-gate" data-stage-gate="2"><span class="gate-number">03</span><span class="gate-glyph">▤</span><strong>DATA</strong><small>Өгөгдөл</small></button>
+            <button type="button" class="stage-gate" data-stage-gate="3"><span class="gate-number">04</span><span class="gate-glyph">✳</span><strong>OUTPUT</strong><small>Үр дүн</small></button>
+          </div>
+        </div>
+        <div class="viewport-crosshair" aria-hidden="true"><span></span><span></span><i></i></div>
+        <div class="viewport-label"><span>REAL-TIME 3D VIEW</span><span id="cameraCoordinates">YAW 00° / ZOOM 100%</span></div>
+        <div class="travel-flash" aria-hidden="true"></div>
+      </div>
+
+      <section class="world-hub-info" id="hubInfo" aria-labelledby="hubTitle">
+        <div class="hud-eyebrow"><i></i> YOU ARE HERE / WORLD 01</div>
+        <h2 id="hubTitle">SYSTEM<br><em>HUB.</em></h2>
+        <p>Гурван порталын аль нэгээр орж, системийн дөрвөн зангилааг судлаарай. Орчныг хулганаар чирж эргүүлж болно.</p>
+        <div class="hub-quick-list" role="group" aria-label="Төсөл рүү шууд орох"><button type="button" data-quick-portal="shop"><span>◇</span> Shop.mn</button><button type="button" data-quick-portal="rental"><span>▤</span> RentalSystem</button><button type="button" data-quick-portal="course"><span>⌘</span> CourseFlow</button></div>
+        <div class="world-hub-counter"><strong>03</strong><span>PORTALS AVAILABLE</span></div>
+      </section>
+
+      <aside class="world-detail-panel" id="worldDetail" aria-label="Төслийн аяллын тайлбар" hidden>
+        <div class="detail-top"><button type="button" class="back-to-hub" id="backToHub">Хаб руу буцах</button><span id="detailProjectType">01 / E-COMMERCE</span></div>
+        <div class="detail-title-line"><span id="detailSymbol" aria-hidden="true">◇</span><div><small>PROJECT ENVIRONMENT</small><h2 id="detailProjectTitle">Shop.mn</h2></div></div>
+        <p id="detailProjectSummary" class="detail-summary"></p>
+        <div class="detail-progress-header"><span>СИСТЕМИЙН ЗАМ</span><strong id="detailProgress">01 / 04</strong></div>
+        <div class="stage-selector" role="group" aria-label="Үе шат сонгох">
+          <button type="button" data-stage-select="0" aria-pressed="true">INPUT</button>
+          <button type="button" data-stage-select="1" aria-pressed="false">LOGIC</button>
+          <button type="button" data-stage-select="2" aria-pressed="false">DATA</button>
+          <button type="button" data-stage-select="3" aria-pressed="false">OUTPUT</button>
+        </div>
+        <div class="stage-story"><span id="stageKicker">01 / INPUT</span><h3 id="stageTitle"></h3><p id="stageDescription"></p><span id="stageTag" class="stage-tag"></span></div>
+        <div class="micro-demo" id="microDemo">
+          <div class="micro-demo-heading"><span><i></i> АЖИЛЛАДАГ ДЕМО</span><small>SIMULATION</small></div>
+          <div class="demo-content" data-demo="shop">
+            <div class="shop-demo-row"><span>Дээл <small>100,000₮</small></span><button type="button" data-cart-add="100000">Нэмэх</button></div>
+            <div class="shop-demo-row"><span>Малгай <small>45,000₮</small></span><button type="button" data-cart-add="45000">Нэмэх</button></div>
+            <div class="shop-demo-total"><span>Сагс <b id="demoCartCount">0</b></span><strong id="demoCartTotal">0₮</strong><button id="resetDemoCart" type="button">Цэвэрлэх</button></div>
+          </div>
+          <div class="demo-content" data-demo="rental" hidden>
+            <div class="role-demo-select"><button type="button" data-demo-role="tenant">Түрээслэгч</button><button type="button" data-demo-role="owner">Эзэмшигч</button><button type="button" data-demo-role="admin">Админ</button></div>
+            <div class="role-demo-display"><strong id="demoRoleTitle"></strong><p id="demoRoleText"></p></div>
+          </div>
+          <div class="demo-content" data-demo="course" hidden>
+            <div class="course-demo-select"><button type="button" data-demo-course="0">Нэвтрэх</button><button type="button" data-demo-course="1">Сонгох</button><button type="button" data-demo-course="2">Батлах</button></div>
+            <div class="role-demo-display"><strong id="demoCourseTitle"></strong><p id="demoCourseText"></p></div>
+          </div>
+          <p class="demo-disclaimer">Энэ нь системийн логикийг ойлгуулах жишээ демо.</p>
+        </div>
+        <button type="button" class="next-step" id="nextStage">Дараагийн зангилаа <span id="nextStepLabel">02 / LOGIC</span></button>
+      </aside>
+      <div class="world-bottom-hud">
+        <div class="direction-pad" aria-label="Камер удирдах"><button type="button" id="turnCameraLeft" aria-label="Зүүн тийш эргүүлэх">◀</button><button type="button" id="moveCameraForward" aria-label="Ойртох">＋</button><button type="button" id="turnCameraRight" aria-label="Баруун тийш эргүүлэх">▶</button><button type="button" id="moveCameraBack" aria-label="Холдох">－</button></div>
+        <p><span class="hint-mouse">ЧИРЭХ = ЭРГҮҮЛЭХ</span><span>W / S = ОЙРТОХ / ХОЛДОХ</span><span>ESC = ГАРАХ</span></p>
+        <button type="button" class="reset-camera" id="resetCamera">Харагдац сэргээх</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

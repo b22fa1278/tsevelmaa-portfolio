@@ -1,0 +1,120 @@
+.support-section {
+  border-top: 1px solid #244654;
+  background: radial-gradient(circle at 14% 35%, #21455555, transparent 40%), #071722;
+  padding: 92px clamp(22px, 5vw, 80px) 102px;
+}
+.support-inner {
+  max-width: 1440px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 480px);
+  gap: clamp(35px, 7vw, 115px);
+  align-items: center;
+}
+.support-intro h2 {
+  font-size: clamp(40px, 5vw, 73px);
+  letter-spacing: -.074em;
+  line-height: 1.13;
+  margin: 0 0 24px;
+}
+.support-intro h2 em { font-style: normal; color: var(--lime); }
+.support-intro > p:not(.section-kicker) {
+  max-width: 560px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #b3cbd0;
+}
+.support-note {
+  display: inline-block;
+  margin-top: 23px;
+  font: 500 11px/1.8 var(--mono);
+  color: #90b2b8;
+}
+.support-card {
+  border: 1px solid #4b6e73;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #143747, #0b2734 74%);
+  padding: clamp(22px, 3vw, 34px);
+  box-shadow: 0 30px 75px #01090b7a, 8px 8px 0 #244548;
+}
+.support-card-top {
+  color: #9dc4c0;
+  font: 600 10px var(--mono);
+  letter-spacing: .12em;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #3c5b60;
+  padding-bottom: 19px;
+  margin-bottom: 25px;
+}
+.support-card-top span:last-child { color: var(--lime); }
+#donationForm label { display: block; font-weight: 800; font-size: 14px; margin-bottom: 12px; }
+.support-amounts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.support-amount {
+  padding: 11px 4px;
+  color: #def0ec;
+  background: #0c2936;
+  border: 1px solid #4a6b73;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.support-amount:hover, .support-amount.is-selected {
+  color: #0b2a23;
+  background: var(--lime);
+  border-color: var(--lime);
+}
+.support-input-wrap { position: relative; margin-top: 15px; }
+.support-input-wrap > span {
+  position: absolute;
+  top: 50%;
+  left: 17px;
+  transform: translateY(-50%);
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--lime);
+}
+#donationAmount {
+  width: 100%;
+  border: 1px solid #547783;
+  border-radius: 9px;
+  background: #09202e;
+  color: #f3ffff;
+  padding: 14px 14px 14px 47px;
+  font-size: 24px;
+  font-weight: 800;
+  outline: none;
+}
+#donationAmount:focus { border-color: var(--lime); box-shadow: 0 0 0 3px #d2ff7625; }
+.support-hint { font-size: 11px; line-height: 1.65; color: #a6bec5; margin: 10px 0 20px; }
+.support-pay { width: 100%; border: 0; }
+.support-pay:disabled { cursor: wait; opacity: .7; transform: none; }
+.support-feedback {
+  margin-top: 17px;
+  border: 1px solid #4b7780;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #e8f8f4;
+  background: #163c47;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.support-feedback.is-error { border-color: #ba7777; background: #522d34; color: #ffdfd8; }
+.support-feedback.is-paid { border-color: #83b08b; background: #245544; color: #e1ffea; }
+.support-payment { text-align: center; padding: 25px 0 0; border-top: 1px solid #3e5c67; margin-top: 22px; }
+.support-payment-title { font: 700 10px var(--mono); color: var(--lime); letter-spacing: .1em; }
+#donationPaymentAmount { font-size: 22px; font-weight: 800; margin: 9px 0 18px; }
+#donationQr { display: block; width: min(100%, 260px); height: auto; margin: 0 auto 17px; border-radius: 11px; background: white; padding: 12px; }
+#donationShortUrl { display: flex; margin: 7px auto 0; max-width: 300px; }
+.support-check { color: var(--lime); background: none; border: 0; text-decoration: underline; text-underline-offset: 4px; font-size: 12px; font-weight: 800; padding: 8px; }
+@media (max-width: 880px) {
+  .support-inner { grid-template-columns: 1fr; }
+  .support-intro h2 { font-size: clamp(40px, 8vw, 62px); }
+  .support-card { max-width: 540px; width: 100%; }
+}
+@media (max-width: 520px) {
+  .support-section { padding: 72px 20px 82px; }
+  .support-card { padding: 20px; box-shadow: 5px 5px 0 #244548; }
+  .support-card-top { font-size: 9px; }
+}
