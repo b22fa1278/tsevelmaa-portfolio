@@ -383,6 +383,7 @@
 
   document.addEventListener("keydown", (event) => {
     if (!state.open) return;
+    if (event.target.closest && event.target.closest("input, textarea")) return;
     if (event.key === "Escape") {
       event.preventDefault();
       closeWorld();
@@ -412,4 +413,7 @@
 
   renderDemos();
   resetCamera();
+
+  // Нууц консол (console.js) эндээс порталыг нээнэ.
+  window.systemExplorer = { enter: enterProject, open: openWorld };
 })();

@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="donation.css">
   <script src="app.js" defer></script>
   <script src="donation.js" defer></script>
+  <script src="console.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -175,7 +176,16 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><a href="#top" class="footer-brand">Ц<span>.</span></a><span>Цэвэлмаа / System Explorer · 2026</span><a href="#top">ДЭЭШ ОЧИХ</a></footer>
+  <footer class="site-footer"><a href="#top" class="footer-brand">Ц<span>.</span></a><span>Цэвэлмаа / System Explorer · 2026</span><button type="button" class="console-trigger" data-open-console aria-label="Нууц системийн консол нээх" title="Нууц консол ( ` )">›_</button><a href="#top">ДЭЭШ ОЧИХ</a></footer>
+
+  <div class="sys-console" id="sysConsole" role="dialog" aria-label="Системийн консол" hidden>
+    <div class="console-bar"><span><i></i><i></i><i></i></span><strong>tsevelmaa@system-explorer:~</strong><button type="button" id="consoleClose" aria-label="Консол хаах">✕</button></div>
+    <div class="console-log" id="consoleLog" aria-live="polite"></div>
+    <form class="console-form" id="consoleForm" autocomplete="off">
+      <label for="consoleInput">›</label>
+      <input id="consoleInput" type="text" spellcheck="false" autocapitalize="off" placeholder="help">
+    </form>
+  </div>
 
   <div class="immersive" id="immersive" role="dialog" aria-label="System Explorer 3D аялал" aria-modal="true" hidden>
     <div class="space-noise" aria-hidden="true"></div>
@@ -274,7 +284,7 @@
       </aside>
       <div class="world-bottom-hud">
         <div class="direction-pad" aria-label="Камер удирдах"><button type="button" id="turnCameraLeft" aria-label="Зүүн тийш эргүүлэх">◀</button><button type="button" id="moveCameraForward" aria-label="Ойртох">＋</button><button type="button" id="turnCameraRight" aria-label="Баруун тийш эргүүлэх">▶</button><button type="button" id="moveCameraBack" aria-label="Холдох">－</button></div>
-        <p><span class="hint-mouse">ЧИРЭХ = ЭРГҮҮЛЭХ</span><span>W / S = ОЙРТОХ / ХОЛДОХ</span><span>ESC = ГАРАХ</span></p>
+        <p><span class="hint-mouse">ЧИРЭХ = ЭРГҮҮЛЭХ</span><span>W / S = ОЙРТОХ / ХОЛДОХ</span><span>ESC = ГАРАХ</span><span>` = КОНСОЛ</span></p>
         <button type="button" class="reset-camera" id="resetCamera">Харагдац сэргээх</button>
       </div>
     </div>
